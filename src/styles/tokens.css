@@ -1,0 +1,73 @@
+/* Every value this design uses. The page's own CSS (site.css) and the booking sheet (booking.css) read them;
+   --accent and its three derived tones are set at run time from the film on the car (src/App.tsx, src/lib/accent.ts). */
+:root {
+  /* Page */
+  --paper: #0b0c0e; /* black: the studio */
+  --raised: #1a1d21; /* graphite */
+  --ink: #eceff1;
+  --soft: #c6ccd1; /* reading text on black */
+  --muted: #9aa3ab; /* small text: 6:1 on graphite */
+  --line: #30363d;
+  --dark: #0b0c0e;
+  --pale: #eceff1; /* the one light section */
+  --pale-ink: #0b0c0e;
+  --pale-soft: #3d444b;
+  --pale-line: #c3c9ce;
+  --danger: #ff9b8c;
+
+  --accent: #2fa39a; /* the film on the car */
+  --on-accent: #0b0c0e;
+  --accent-ink: #1d766f;
+  --accent-light: #2fa39a;
+
+  /* Type */
+  --font-display: 'Michroma', 'Eurostile Extended', 'Arial Black', sans-serif;
+  --font-text: 'Encode Sans Variable', 'Encode Sans', system-ui, sans-serif;
+  --font-label: var(--font-text);
+
+  /* Shape and rhythm */
+  --radius: 0px;
+  --radius-lg: 0px;
+  --gutter: clamp(1.25rem, 3.4vw, 3.5rem);
+  --header: 4.25rem;
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --pull: cubic-bezier(0.5, 0.05, 0.18, 1); /* film pulled over the car */
+  --screen: 100svh;
+
+  /* The booking sheet (booking.css reads only these) */
+  --bk-bg: #15181b;
+  --bk-ink: var(--ink);
+  --bk-soft: var(--soft);
+  --bk-muted: #a3acb4;
+  --bk-line: #333a41;
+  --bk-line-strong: #7f8992; /* borders of inputs: 3:1 or more on --bk-field */
+  --bk-field: #0b0c0e;
+  --bk-wash: color-mix(in srgb, var(--accent-light) 14%, transparent);
+  --bk-accent: var(--accent);
+  --bk-on-accent: var(--on-accent);
+  --bk-accent-ink: var(--accent-light);
+  --bk-danger: var(--danger);
+  --bk-head-bg: #0b0c0e;
+  --bk-head-ink: var(--ink);
+  --bk-head-line: #0b0c0e;
+  --bk-summary-bg: #0b0c0e;
+  --bk-summary-ink: var(--bk-ink);
+  --bk-summary-muted: var(--bk-muted);
+  --bk-summary-line: var(--bk-line);
+  --bk-veil: rgb(5 6 7 / 0.66);
+  --bk-radius: var(--radius);
+  --bk-radius-lg: var(--radius-lg);
+  --bk-day-radius: var(--radius);
+  --bk-title-font: var(--font-display);
+  --bk-title-weight: 400;
+  --bk-title-tracking: -0.01em;
+  --bk-title-case: none;
+  --bk-label-font: var(--font-label);
+  --bk-label-weight: 600;
+  --bk-label-size: 0.8125rem;
+  --bk-label-case: none;
+  --bk-label-tracking: 0;
+  --bk-aside: 38%; /* split layout: the brand pane's width */
+}
+/* The Live Demo's floating bar sits at the foot of the screen: the first screen ends above it. */
+:root:has(.bdock) { --screen: calc(100svh - 4.75rem); }
