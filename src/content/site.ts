@@ -23,7 +23,7 @@ export const siteContent = defineSiteContent({
       label: 'Brand',
       description: 'Your name or logo and your colour.',
       fields: [
-        { type: 'text', id: 'brand.wordmark', label: 'Name', help: 'Shown in the header.', default: 'Overcoat', maxLength: 28, required: true },
+        { type: 'text', id: 'brand.wordmark', label: 'Name', help: 'Shown in the header.', default: 'Overcoat', maxLength: 40, required: true },
         { type: 'image', id: 'brand.logo', label: 'Logo', help: 'Optional. Replaces the name in the header.', default: null, aspectRatio: 4 },
         { type: 'color', id: 'brand.accent', label: 'Brand colour', help: 'Also the first film: the color the car wears when the page opens. Text on it is chosen for you.', default: '#2fa39a' },
       ],
